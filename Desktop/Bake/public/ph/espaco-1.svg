@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 660">
+  <rect width="450" height="660" fill="#5C4230"/>
+  <rect x="18" y="18" width="414" height="624" rx="24" fill="none" stroke="#D9A94E" stroke-width="3" stroke-dasharray="8 10"/>
+  <text x="225" y="300" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="66" fill="#F5C842">Bake</text>
+  <text x="225" y="360" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#FAF5EE" opacity="0.8">FOTO DO AMBIENTE</text>
+  <text x="225" y="390" text-anchor="middle" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#FAF5EE" opacity="0.6">EM BREVE</text>
+</svg>

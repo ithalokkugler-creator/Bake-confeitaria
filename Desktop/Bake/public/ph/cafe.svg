@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#FAF5EE"/>
+  <rect x="24" y="24" width="552" height="752" rx="32" fill="none" stroke="#D9A94E" stroke-width="3" stroke-dasharray="10 12"/>
+  <g transform="translate(300 360)" stroke="#3B2A1E" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M -80 -30 L -60 90 L 60 90 L 80 -30 Z" fill="#FFFFFF"/>
+    <path d="M -74 0 L 74 0" stroke="#D9A94E"/>
+    <path d="M -40 -70 C -40 -95 -20 -95 -20 -118" stroke="#B67B3D"/>
+    <path d="M 8 -70 C 8 -95 28 -95 28 -118" stroke="#B67B3D"/>
+  </g>
+  <text x="300" y="560" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#5C4230">café especial</text>
+  <text x="300" y="610" text-anchor="middle" font-family="sans-serif" font-size="20" letter-spacing="4" fill="#B67B3D">FOTO EM BREVE</text>
+</svg>

@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf5ee;
+  --color-choco: #3b2a1e;
+  --color-choco-mid: #5c4230;
+  --color-gold: #d9a94e;
+  --color-neon: #f5c842;
+  --color-caramel: #b67b3d;
+  --color-ninho: #f2e3c4;
+}
+
+html {
+  background: #ffffff;
+  scroll-behavior: auto;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-choco);
+  font-family: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-choco);
+}
+
+/* ---------- utilitários da marca ---------- */
+
+/* Títulos usam Lumiare, a fonte da marca (Bricolage como reserva) */
+.font-display {
+  font-family: var(--font-lumiare), var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+.font-script {
+  font-family: var(--font-grand-hotel), "Segoe Script", cursive;
+}
+/* Grotesco pesado, para os poucos casos que pedem impacto extra */
+.font-grotesk {
+  font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Texto só contorno (marquee "OS QUERIDINHOS") */
+.text-outline {
+  -webkit-text-stroke: 2px rgba(59, 42, 30, 0.28);
+  color: transparent;
+}
+
+/* Hero — legibilidade do título sobre a foto clara do cookie.
+   Scrim: uma luz difusa por trás do texto clareia o cookie sem tocar nas letras
+   (nada de brilho/contorno nas letras). Some sobre as bordas brancas. */
+.hero-scrim {
+  position: absolute;
+  inset: -20% -18%;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 56% 52% at 50% 49%,
+    rgba(255, 255, 255, 0.94) 0%,
+    rgba(255, 255, 255, 0.82) 36%,
+    rgba(255, 255, 255, 0.48) 60%,
+    rgba(255, 255, 255, 0) 78%
+  );
+}
+/* Sombra tênue só para dar corpo às letras finas da Lumiare no hero (sem brilho) */
+.hero-title {
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+/* Neon da parede da loja */
+.neon {
+  color: var(--color-neon);
+  text-shadow:
+    0 0 6px rgba(245, 200, 66, 0.9),
+    0 0 18px rgba(245, 200, 66, 0.55),
+    0 0 48px rgba(245, 200, 66, 0.35),
+    0 0 110px rgba(245, 200, 66, 0.22);
+}
+.neon-dim {
+  color: rgba(245, 200, 66, 0.14);
+  text-shadow: none;
+}
+
+/* Cursor customizado (desktop) */
+@media (pointer: fine) {
+  html.has-cursor,
+  html.has-cursor a,
+  html.has-cursor button {
+    cursor: none;
+  }
+}
+
+/* Seta do indicador de scroll */
+@keyframes bake-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(8px);
+    opacity: 0.4;
+  }
+}
+.scroll-hint-arrow {
+  animation: bake-bounce 1.6s ease-in-out infinite;
+}
+
+/* Pin pulsando no mapa */
+@keyframes bake-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.map-ping {
+  animation: bake-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Vapor do café */
+@keyframes bake-steam {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-26px) scaleX(1.4);
+    opacity: 0;
+  }
+}
+.steam path {
+  animation: bake-steam 2.6s ease-out infinite;
+  transform-origin: center bottom;
+}
+.steam path:nth-child(2) {
+  animation-delay: 0.9s;
+}
+.steam path:nth-child(3) {
+  animation-delay: 1.7s;
+}
+
+/* Giro dos selos circulares */
+@keyframes bake-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.badge-spin {
+  animation: bake-spin 14s linear infinite;
+  transform-origin: center;
+}
+.badge-spin-wrap:hover .badge-spin {
+  animation-play-state: paused;
+}
+
+/* Barra de rolagem discreta */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 999px;
+  border: 2px solid var(--color-cream);
+}
+
+/* Acessibilidade: reduz movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Foco visível dourado */
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}

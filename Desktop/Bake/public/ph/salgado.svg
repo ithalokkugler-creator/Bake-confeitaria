@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F2E3C4"/>
+  <rect x="24" y="24" width="552" height="752" rx="32" fill="none" stroke="#B67B3D" stroke-width="3" stroke-dasharray="10 12"/>
+  <g transform="translate(300 350)" fill="#E8C87E" stroke="#B67B3D" stroke-width="4">
+    <circle cx="-60" cy="10" r="46"/>
+    <circle cx="46" cy="-24" r="40"/>
+    <circle cx="40" cy="52" r="34"/>
+  </g>
+  <text x="300" y="560" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#5C4230">pão de queijo &amp; cia</text>
+  <text x="300" y="610" text-anchor="middle" font-family="sans-serif" font-size="20" letter-spacing="4" fill="#B67B3D">FOTO EM BREVE</text>
+</svg>
